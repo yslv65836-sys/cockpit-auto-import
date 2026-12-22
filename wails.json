@@ -1,0 +1,19 @@
+{
+  "$schema": "https://wails.io/schemas/config.v2.json",
+  "name": "cockpit-auto-import",
+  "outputfilename": "cockpit-auto-import",
+  "frontend:install": "npm install",
+  "frontend:build": "npm run build",
+  "frontend:dev:watcher": "npm run dev",
+  "frontend:dev:serverUrl": "auto",
+  "author": {
+    "name": "cockpit-auto-import"
+  },
+  "info": {
+    "companyName": "cockpit-auto-import",
+    "productName": "Cockpit Auto Import",
+    "productVersion": "1.0.0",
+    "copyright": "MIT License",
+    "comments": "Lightweight auto OAuth importer and re-importer for Cockpit Tools"
+  }
+}
