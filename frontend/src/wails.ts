@@ -28,7 +28,6 @@ export interface Settings {
   cockpitCliPath: string;
   debugPort: number;
   browserPath: string;
-  headless: boolean;
   skipExisting: boolean;
   autoReimport: boolean;
   autoReimportIntervalMin: number;

@@ -335,7 +335,6 @@ func (r *Runner) importOne(ctx context.Context, acc store.Account, settings stor
 		TOTPSecret: acc.TOTPSecret,
 	}, browser.Options{
 		BrowserPath: settings.BrowserPath,
-		Headless:    settings.Headless,
 		Log: func(level, msg string) {
 			r.Log(level, acc.Email, msg)
 		},

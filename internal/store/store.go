@@ -61,7 +61,6 @@ type Settings struct {
 	CockpitCliPath          string `json:"cockpitCliPath"`
 	DebugPort               int    `json:"debugPort"`
 	BrowserPath             string `json:"browserPath"`
-	Headless                bool   `json:"headless"`
 	SkipExisting            bool   `json:"skipExisting"`
 	AutoReimport            bool   `json:"autoReimport"`
 	AutoReimportIntervalMin int    `json:"autoReimportIntervalMin"`
@@ -70,7 +69,6 @@ type Settings struct {
 func DefaultSettings() Settings {
 	return Settings{
 		DebugPort:               9223,
-		Headless:                false,
 		SkipExisting:            true,
 		AutoReimport:            false,
 		AutoReimportIntervalMin: 30,

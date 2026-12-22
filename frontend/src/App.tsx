@@ -516,9 +516,6 @@ export default function App() {
           <Form.Item label="跳过 Cockpit 中已存在的账号" name="skipExisting" valuePropName="checked">
             <Switch />
           </Form.Item>
-          <Form.Item label="无头模式运行浏览器" name="headless" valuePropName="checked">
-            <Switch />
-          </Form.Item>
           <Form.Item label="开启后台定时自动重导" name="autoReimport" valuePropName="checked">
             <Switch />
           </Form.Item>

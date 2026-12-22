@@ -37,7 +37,6 @@ type Credentials struct {
 
 type Options struct {
 	BrowserPath string
-	Headless    bool
 	Timeout     time.Duration
 	IdleTimeout time.Duration
 	Log         func(level, msg string)
@@ -390,15 +389,13 @@ func RunOAuthLogin(ctx context.Context, authURL string, creds Credentials, opts 
 	l := launcher.New().
 		Bin(bin).
 		UserDataDir(tmpDir).
-		Headless(opts.Headless).
+		Headless(false).
 		Set("no-first-run").
 		Set("no-default-browser-check").
 		Set("disable-blink-features", "AutomationControlled").
-		Set("disable-background-networking")
-
-	if !opts.Headless {
-		l = l.Set("window-size", "1100,800").Set("window-position", "-32000,-32000")
-	}
+		Set("disable-background-networking").
+		Set("window-size", "1100,800").
+		Set("window-position", "-32000,-32000")
 
 	controlURL, err := l.Launch()
 	if err != nil {
