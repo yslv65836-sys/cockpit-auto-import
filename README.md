@@ -2,6 +2,8 @@
 
 面向 Windows 的轻量级单文件桌面工具，用于将 `账号--密码--2FA` 批量自动登录并导入 [**Cockpit Tools**](https://github.com/jlcodes99/cockpit-tools/releases)，并在账号授权失效时自动重新导入。
 
+> **图文教程**：[完整使用、手动导入与 Cockpit Tools 本地 API 反代指南](./docs/GUIDE.md)
+
 - **单文件便携**：基于 Go + Wails 2 编译为单个 `.exe`，不依赖 Python、Node.js 或额外浏览器内核。
 - **自动隔离登录**：调用本机已安装的 Chrome 或 Edge，每个账号使用独立临时配置目录完成 OAuth 登录，结束后自动销毁临时目录。
 - **离线 2FA 自动填充**：内置 RFC 6238 TOTP 生成器，临近 30 秒刷新周期时自动等待下一周期再提交。
